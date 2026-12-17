@@ -3,7 +3,9 @@
 A DuckyScript BadUSB payload for Windows that launches PowerShell, plays a synthesized looping tune and text-to-speech voice line in memory, and spawns floating pop-up windows at random screen positions.
 
 ## Payloads
-- `you_are_an_idiot` opens 1000 windows, and `you_are_an_idiot_killer` opens 10,000.
+- This repositoy is divided in two parts: ofline and online. For speed, i'd reccomend using online if the target pc is online. Offline uses tts audio so it wont be as clear as the song is and its notecibly slower.
+- V1 works by opening 1.000 to 10.000 windows inside powershell that open randomly on the screen and can be closed by ALT+F4
+- V2 opens an uncloseable screen that can only be closed by pressong CTRL+SHIFT+Q
 
 ## Target Environment
 - **OS:** Windows 10 / Windows 11
